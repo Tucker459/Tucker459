@@ -3,7 +3,7 @@
 ## :speech_balloon: Bio
 Hi, I'm Christian! I lead Solutions Architecture for Public Sector East at Elastic, where I work on search, security, and observability architecture — Elasticsearch cluster design, SIEM and threat detection pipelines, and GenAI systems built on RAG and vector search.
 
-I came up through infrastructure. Before Elastic I was Director of DevOps at Concourse Labs, where I ran a full AWS→GCP migration, built the company's first unified observability stack (Prometheus, Loki, Cortex, Grafana) across EKS, and designed multi-AZ/multi-region DR with Terraform, Helm, and Velero. Before that: Kubernetes and OpenShift platform work at IBM, and AWS governance tooling across 600+ accounts at GE. That engineering background is still how I approach problems — I'd rather size the cluster correctly than explain later why it fell over :smirk:
+I came up through infrastructure. Before Elastic I was Director of DevOps at Concourse Labs, where I ran a full AWS→GCP migration, operationalized the observability stack (Prometheus, Loki, Cortex, Grafana) across EKS for production, and designed multi-AZ/multi-region DR with Terraform, Helm, and Velero. Before that: Kubernetes and OpenShift platform work at IBM, and AWS governance tooling across 600+ accounts at GE. That engineering background is still how I approach problems — I'd rather size the cluster correctly than explain later why it fell over :smirk:
 
 MS Computer Science, University of Illinois Urbana-Champaign.
 
