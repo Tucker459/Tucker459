@@ -1,33 +1,22 @@
 ### Christian Tucker :wave:
 
-<!--
-**Tucker459/Tucker459** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 ## :speech_balloon: Bio
-Hi, I'm Christian! I'm currently a Lead DevOps Engineer at Concourse Labs. Primarily focused on building cloud infrastructure and enhancing distrubted systems.  Super interested in building, securing, and monitoring distributed systems so that is where my focus has been lately. Geeking out on kubernetes currently :smirk: . 
+Hi, I'm Christian! I lead Solutions Architecture for Public Sector East at Elastic, where I work on search, security, and observability architecture — Elasticsearch cluster design, SIEM and threat detection pipelines, and GenAI systems built on RAG and vector search.
+
+I came up through infrastructure. Before Elastic I was Director of DevOps at Concourse Labs, where I ran a full AWS→GCP migration, operationalized the observability stack (Prometheus, Loki, Cortex, Grafana) across EKS for production, and designed multi-AZ/multi-region DR with Terraform, Helm, and Velero. Before that: Kubernetes and OpenShift platform work at IBM Quantum, and AWS governance tooling across 600+ accounts at GE. That engineering background is still how I approach problems — I'd rather size the cluster correctly than explain later why it fell over :smirk:
+
+MS Computer Science, University of Illinois Urbana-Champaign.
 
 ## :octopus: Currently Focused On
-:cloud: AWS 
+:mag: **Search & GenAI** — Elasticsearch, RAG, semantic search, dense/sparse vector models, reciprocal rank fusion
 
-:space_invader: Kubernetes
+:shield: **Security & Observability** — Elastic SIEM, threat detection, Kibana, Grafana, Prometheus, Loki
 
-:deciduous_tree: Go (Rust Soon)
+:space_invader: **Kubernetes** — EKS, GKE, IKS, OpenShift, Helm, Docker
 
-:black_joker: Terraform
+:cloud: **Cloud** — AWS (incl. GovCloud), GCP, IBM Cloud; migration and cost optimization
 
-:wrench: Ansible
+:deciduous_tree: **Languages** — Go, Python
 
 ## :mailbox: Get In Touch
 LinkedIn: [Christian's LinkedIn](https://www.linkedin.com/in/christiantucker1/)
