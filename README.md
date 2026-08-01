@@ -16,8 +16,6 @@ MS Computer Science, University of Illinois Urbana-Champaign.
 
 :cloud: **Cloud** — AWS (incl. GovCloud), GCP, IBM Cloud; migration and cost optimization
 
-:black_joker: **Infrastructure as Code** — Terraform, Ansible, GitLab CI/CD, Jenkins, Vault
-
 :deciduous_tree: **Languages** — Go, Python
 
 ## :mailbox: Get In Touch
