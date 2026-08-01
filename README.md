@@ -1,26 +1,24 @@
 ### Christian Tucker :wave:
 
 ## :speech_balloon: Bio
-Hi, I'm Christian! I'm a Lead DevOps Engineer at Concourse Labs, where I work on cloud infrastructure and the distributed systems that run on top of it. Most of my time goes to platform work: designing multi-account AWS architecture, running workloads on Kubernetes, and codifying the whole thing so it's reproducible instead of hand-tuned. I care a lot about the boring parts that make systems survivable — policy enforced as code rather than as a wiki page, deployments that can be rolled back, and enough telemetry to actually explain an incident after the fact.
+Hi, I'm Christian! I lead Solutions Architecture for Public Sector East at Elastic, where I work on search, security, and observability architecture — Elasticsearch cluster design, SIEM and threat detection pipelines, and GenAI systems built on RAG and vector search.
 
-Lately I've been deep in Kubernetes internals — schedulers, operators, and the control-plane behavior you only learn by breaking things :smirk: — and writing more of my tooling in Go.
+I came up through infrastructure. Before Elastic I was Director of DevOps at Concourse Labs, where I ran a full AWS→GCP migration, built the company's first unified observability stack (Prometheus, Loki, Cortex, Grafana) across EKS, and designed multi-AZ/multi-region DR with Terraform, Helm, and Velero. Before that: Kubernetes and OpenShift platform work at IBM, and AWS governance tooling across 600+ accounts at GE. That engineering background is still how I approach problems — I'd rather size the cluster correctly than explain later why it fell over :smirk:
+
+MS Computer Science, University of Illinois Urbana-Champaign.
 
 ## :octopus: Currently Focused On
-:cloud: **AWS** — multi-account architecture, IAM boundaries, VPC networking, EKS
+:mag: **Search & GenAI** — Elasticsearch, RAG, semantic search, dense/sparse vector models, reciprocal rank fusion
 
-:space_invader: **Kubernetes** — operators & CRDs, Helm, autoscaling, workload isolation
+:shield: **Security & Observability** — Elastic SIEM, threat detection, Kibana, Grafana, Prometheus, Loki
 
-:black_joker: **Terraform** — reusable modules, remote state, drift detection
+:space_invader: **Kubernetes** — EKS, GKE, IKS, OpenShift, Helm, Docker
 
-:wrench: **Ansible** — configuration management and fleet-wide provisioning
+:cloud: **Cloud** — AWS (incl. GovCloud), GCP, IBM Cloud; migration and cost optimization
 
-:deciduous_tree: **Go** — CLIs, controllers, and internal platform services (still picking away at Rust)
+:black_joker: **Infrastructure as Code** — Terraform, Ansible, GitLab CI/CD, Jenkins, Vault
 
-:closed_lock_with_key: **Policy-as-Code** — guardrails and compliance checks enforced in CI, not after deploy
-
-:arrows_counterclockwise: **CI/CD & GitOps** — pipeline design, automated promotion, declarative deploys
-
-:bar_chart: **Observability** — metrics, tracing, and SLOs for distributed systems
+:deciduous_tree: **Languages** — Go, Python
 
 ## :mailbox: Get In Touch
 LinkedIn: [Christian's LinkedIn](https://www.linkedin.com/in/christiantucker1/)
