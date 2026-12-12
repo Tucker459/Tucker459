@@ -1,18 +1,28 @@
-### Christian Tucker :wave:
+### Hi, I'm Christian 👋
 
 ## :speech_balloon: Bio
-Hi, I'm Christian! I lead Solutions Architecture for Public Sector East at Elastic, where I work on search, security, and observability architecture — Elasticsearch cluster design, SIEM and threat detection pipelines, and GenAI systems built on RAG and vector search.
 
-I came up through infrastructure. Before Elastic I was Director of DevOps at Concourse Labs, where I ran a full AWS→GCP migration, operationalized the observability stack (Prometheus, Loki, Cortex, Grafana) across EKS for production, and designed multi-AZ/multi-region DR with Terraform, Helm, and Velero. Before that: Kubernetes and OpenShift platform work at IBM Quantum, and AWS governance tooling across 600+ accounts at GE. That engineering background is still how I approach problems — I'd rather size the cluster correctly than explain later why it fell over :smirk:
+
+I lead the Public Sector Solutions Architecture pre-sales team at **Elastic**. Most days I'm working on search, security, and observability: sizing Elasticsearch clusters, building SIEM and threat detection pipelines, and putting together GenAI systems with RAG and vector search.
+
+### Where I came from
+
+I started out in infrastructure, and it shows:
+
+- **Concourse Labs**: Director of DevOps. Moved everything from AWS to GCP, got Prometheus, Loki, Cortex, and Grafana running in production on EKS, and built multi-region DR with Terraform, Helm, and Velero.
+- **IBM Quantum**: Kubernetes and OpenShift platform work.
+- **GE**: AWS governance tooling across 600+ accounts.
+
+I still think like an engineer. I'd rather size the cluster right the first time than explain later why it fell over. 🙃
 
 MS Computer Science, University of Illinois Urbana-Champaign.
 
 ## :octopus: Currently Focused On
 :shield: **Security** — Elastic SIEM, Threat Detection, Threat Hunting, EDR/XDR, SOAR, MITRE ATT&CK, MITRE ATLAS, Machine Learning - Anomaly Detection
 
-:mag: **Search & GenAI** — Elasticsearch, RAG, Semantic Search, Dense/Sparse Vector Models, Reciprocal Rank Fusion (RRF)
-
 :microscope: **Observability** - Kibana, Grafana, Prometheus, Loki, APM, Infrastructure Monitoring, Metrics
+
+:mag: **Search & GenAI** — Elasticsearch, RAG, Semantic Search, Dense/Sparse Vector Models, Reciprocal Rank Fusion (RRF)
 
 :space_invader: **Kubernetes** — EKS, GKE, IKS, OpenShift, Helm, Docker
 
