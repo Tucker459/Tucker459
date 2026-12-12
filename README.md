@@ -8,9 +8,11 @@ I came up through infrastructure. Before Elastic I was Director of DevOps at Con
 MS Computer Science, University of Illinois Urbana-Champaign.
 
 ## :octopus: Currently Focused On
-:mag: **Search & GenAI** — Elasticsearch, RAG, semantic search, dense/sparse vector models, reciprocal rank fusion
+:shield: **Security** — Elastic SIEM, Threat Detection, Threat Hunting, EDR/XDR, SOAR, MITRE ATT&CK, MITRE ATLAS, Machine Learning - Anomaly Detection
 
-:shield: **Security & Observability** — Elastic SIEM, threat detection, Kibana, Grafana, Prometheus, Loki
+:mag: **Search & GenAI** — Elasticsearch, RAG, Semantic Search, Dense/Sparse Vector Models, Reciprocal Rank Fusion (RRF)
+
+::microscope: **Observability** - Kibana, Grafana, Prometheus, Loki, APM, Infrastructure Monitoring, Metrics
 
 :space_invader: **Kubernetes** — EKS, GKE, IKS, OpenShift, Helm, Docker
 
