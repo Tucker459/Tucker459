@@ -12,7 +12,7 @@ MS Computer Science, University of Illinois Urbana-Champaign.
 
 :mag: **Search & GenAI** — Elasticsearch, RAG, Semantic Search, Dense/Sparse Vector Models, Reciprocal Rank Fusion (RRF)
 
-::microscope: **Observability** - Kibana, Grafana, Prometheus, Loki, APM, Infrastructure Monitoring, Metrics
+:microscope: **Observability** - Kibana, Grafana, Prometheus, Loki, APM, Infrastructure Monitoring, Metrics
 
 :space_invader: **Kubernetes** — EKS, GKE, IKS, OpenShift, Helm, Docker
 
